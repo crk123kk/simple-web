@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>展会获客自动化案例 | 瀚图出海</title>
+  <meta name="description" content="会前邀约页面、现场扫码表单、会后邮件培育和销售提醒，把展会变成完整获客周期。">
+  <link rel="stylesheet" href="../css/site.css">
+</head>
+<body>
+
+<div class="progress" aria-hidden="true"></div>
+<div class="cursor-light" aria-hidden="true"></div>
+<header class="site-header solid">
+  <div class="container nav-inner">
+    <a class="brand" href="../index.html" aria-label="瀚图出海首页"><span class="brand-mark" aria-hidden="true">
+  <svg viewBox="0 0 64 64" fill="none">
+    <path d="M9 11c5-2 9 1 14 0 6-1 9-3 15-1 5 2 10 0 16 1 2 7-1 11 0 17 1 6 3 10 1 16-2 5 1 9-1 14-7 1-11-2-17-1-6 1-10 3-16 1-5-2-9 1-14-1-1-7 2-11 1-17-1-6-3-10-1-16 2-5-1-9 2-13Z" fill="#2B075F"/>
+    <path d="M47 18c-11 1-22 5-29 14-5 7-3 16 4 19 9 4 22-1 25-11 2-8-5-14-13-12-8 2-13 10-10 17 2 5 9 7 14 4 5-3 6-10 2-13-4-3-11-1-13 4" stroke="#fff" stroke-width="3.3" stroke-linecap="round"/>
+    <circle cx="18" cy="18" r="1.5" fill="#fff"/>
+    <circle cx="27" cy="21" r="1.7" fill="#fff"/>
+    <circle cx="38" cy="17" r="1.3" fill="#fff"/>
+    <circle cx="48" cy="28" r="2" fill="#fff"/>
+    <circle cx="16" cy="42" r="2.4" fill="#fff"/>
+    <circle cx="33" cy="52" r="1.3" fill="#fff"/>
+  </svg>
+</span>
+<span class="brand-name"><strong>瀚图出海</strong><span>Hanto Global</span></span></a>
+    <nav class="nav-links" aria-label="主导航">
+
+<div class="nav-item">
+  <button class="nav-trigger" type="button">建站服务 <svg viewBox="0 0 24 24" fill="none"><path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  <div class="mega">
+    <div class="mega-grid">
+      <div class="mega-panel">
+        <strong>从网站开始，搭建外贸增长系统</strong>
+        <p>AI 智能建站、WordPress、Shopify 与定制开发统一规划，让网站承接流量、询盘和成交。</p>
+        <div class="mini-stat"><span><b>13+</b>年经验</span><span><b>AI</b>增长系统</span></div>
+      </div>
+      <div class="mega-col"><h6>建站服务</h6>
+<a class="mega-link" href="../pages/ai-website.html">
+  <i>01</i><span><b>AI 智能建站</b><small>用 AI 快速完成外贸网站的信息架构、页面设计、S...</small></span>
+</a>
+<a class="mega-link" href="../pages/wordpress-website.html">
+  <i>02</i><span><b>WordPress 外贸建站</b><small>面向 B2B 工厂和服务企业，搭建可运营、可维护、...</small></span>
+</a>
+<a class="mega-link" href="../pages/shopify-website.html">
+  <i>03</i><span><b>Shopify 独立站建设</b><small>为 DTC 品牌和跨境电商搭建 Shopify 独...</small></span>
+</a></div><div class="mega-col"><h6>AI 增长</h6>
+<a class="mega-link" href="../pages/ai-customer-service.html">
+  <i>01</i><span><b>AI 智能客服</b><small>把产品资料、FAQ、应用场景和售前问题训练成多语言...</small></span>
+</a>
+<a class="mega-link" href="../pages/ai-lead-generation.html">
+  <i>02</i><span><b>AI 获客系统</b><small>基于客户画像、行业关键词、LinkedIn 和邮件...</small></span>
+</a>
+<a class="mega-link" href="../pages/ai-content-marketing.html">
+  <i>03</i><span><b>AI 内容营销</b><small>批量生成 SEO 文章、产品描述、问答、视频脚本、...</small></span>
+</a></div><div class="mega-col"><h6>工具中心</h6>
+<a class="mega-link" href="../pages/website-diagnosis.html">
+  <i>01</i><span><b>免费网站诊断工具</b><small>通过网站链接快速输出 SEO、速度、结构、转化和内...</small></span>
+</a>
+<a class="mega-link" href="../pages/seo-score.html">
+  <i>02</i><span><b>SEO 评分工具</b><small>围绕标题、描述、H 标签、收录、速度、内链和内容质...</small></span>
+</a>
+<a class="mega-link" href="../pages/quotation-calculator.html">
+  <i>03</i><span><b>外贸网站报价计算器</b><small>根据页面数量、语言、平台、功能和营销模块生成报价区...</small></span>
+</a></div>
+    </div>
+  </div>
+</div>
+
+<div class="nav-item">
+  <button class="nav-trigger" type="button">营销获客 <svg viewBox="0 0 24 24" fill="none"><path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  <div class="mega">
+    <div class="mega-grid">
+      <div class="mega-panel">
+        <strong>让流量、内容和广告进入同一张增长地图</strong>
+        <p>SEO、Google SEM、Facebook 投流、社媒运营和邮件营销共同服务于询盘质量。</p>
+        <div class="mini-stat"><span><b>13+</b>年经验</span><span><b>AI</b>增长系统</span></div>
+      </div>
+      <div class="mega-col"><h6>营销获客</h6>
+<a class="mega-link" href="../pages/seo.html">
+  <i>01</i><span><b>Google SEO 优化</b><small>从关键词、技术结构、内容集群、产品页和外链策略入手...</small></span>
+</a>
+<a class="mega-link" href="../pages/technical-seo.html">
+  <i>02</i><span><b>技术 SEO</b><small>处理索引、速度、结构化数据、站点地图、重复内容和页...</small></span>
+</a>
+<a class="mega-link" href="../pages/content-seo.html">
+  <i>03</i><span><b>内容 SEO</b><small>围绕买家问题和产品场景生产文章、问答、指南、案例和...</small></span>
+</a></div><div class="mega-col"><h6>内容资源</h6>
+<a class="mega-link" href="../pages/blog.html">
+  <i>01</i><span><b>博客中心</b><small>持续发布外贸建站、SEO、广告投放、社媒运营、AI...</small></span>
+</a>
+<a class="mega-link" href="../pages/knowledge-base.html">
+  <i>02</i><span><b>外贸建站知识库</b><small>系统沉淀外贸建站、SEO、广告、AI 工具和运营方...</small></span>
+</a>
+<a class="mega-link" href="../pages/q-and-a.html">
+  <i>03</i><span><b>问答中心</b><small>把客户常问问题做成可被搜索的 Q&amp;A 页面，覆盖大...</small></span>
+</a></div><div class="mega-col"><h6>案例中心</h6>
+<a class="mega-link" href="../pages/cases.html">
+  <i>01</i><span><b>案例中心</b><small>集中展示建站、SEO、广告、AI 客服、展会获客和...</small></span>
+</a>
+<a class="mega-link" href="../pages/case-b2b-factory-seo.html">
+  <i>02</i><span><b>B2B 工厂 SEO 增长案例</b><small>通过产品目录、技术内容、问答和 AI 客服提升工业...</small></span>
+</a>
+<a class="mega-link" href="../pages/case-shopify-brand.html">
+  <i>03</i><span><b>Shopify 品牌转化案例</b><small>优化品牌视觉、产品页、评论、套装组合和再营销事件，...</small></span>
+</a></div>
+    </div>
+  </div>
+</div>
+
+<div class="nav-item">
+  <button class="nav-trigger" type="button">资源与案例 <svg viewBox="0 0 24 24" fill="none"><path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  <div class="mega">
+    <div class="mega-grid">
+      <div class="mega-panel">
+        <strong>把知识库做成自然流量入口</strong>
+        <p>文章、问答、视频、工具和案例共同组成可持续积累的内容资产。</p>
+        <div class="mini-stat"><span><b>13+</b>年经验</span><span><b>AI</b>增长系统</span></div>
+      </div>
+      <div class="mega-col"><h6>内容资源</h6>
+<a class="mega-link" href="../pages/blog.html">
+  <i>01</i><span><b>博客中心</b><small>持续发布外贸建站、SEO、广告投放、社媒运营、AI...</small></span>
+</a>
+<a class="mega-link" href="../pages/knowledge-base.html">
+  <i>02</i><span><b>外贸建站知识库</b><small>系统沉淀外贸建站、SEO、广告、AI 工具和运营方...</small></span>
+</a>
+<a class="mega-link" href="../pages/q-and-a.html">
+  <i>03</i><span><b>问答中心</b><small>把客户常问问题做成可被搜索的 Q&amp;A 页面，覆盖大...</small></span>
+</a></div><div class="mega-col"><h6>案例中心</h6>
+<a class="mega-link" href="../pages/cases.html">
+  <i>01</i><span><b>案例中心</b><small>集中展示建站、SEO、广告、AI 客服、展会获客和...</small></span>
+</a>
+<a class="mega-link" href="../pages/case-b2b-factory-seo.html">
+  <i>02</i><span><b>B2B 工厂 SEO 增长案例</b><small>通过产品目录、技术内容、问答和 AI 客服提升工业...</small></span>
+</a>
+<a class="mega-link" href="../pages/case-shopify-brand.html">
+  <i>03</i><span><b>Shopify 品牌转化案例</b><small>优化品牌视觉、产品页、评论、套装组合和再营销事件，...</small></span>
+</a></div><div class="mega-col"><h6>行业方案</h6>
+<a class="mega-link" href="../pages/b2b-factory.html">
+  <i>01</i><span><b>B2B 工厂出海方案</b><small>为制造型企业搭建产品目录、应用场景、证书实力、案例...</small></span>
+</a>
+<a class="mega-link" href="../pages/machinery.html">
+  <i>02</i><span><b>机械设备外贸网站</b><small>围绕型号、参数、应用场景、视频演示和售后能力建立机...</small></span>
+</a>
+<a class="mega-link" href="../pages/industrial-parts.html">
+  <i>03</i><span><b>工业零部件网站</b><small>适合 SKU 多、参数复杂、定制需求强的零部件企业...</small></span>
+</a></div>
+    </div>
+  </div>
+</div>
+      <a class="nav-trigger" href="../pages/blog.html">博客</a>
+      <a class="nav-trigger" href="../pages/contact.html">联系我们</a>
+      <a class="nav-trigger" href="../pages/pricing.html">价格</a>
+      <a class="nav-trigger" href="../pages/process.html">流程</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="ghost-link" href="../pages/cases.html">案例</a>
+      <a class="btn btn-primary magnetic" href="../pages/contact.html">免费诊断 <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a>
+    </div>
+    <button class="mobile-toggle" type="button" aria-label="打开菜单">
+      <svg viewBox="0 0 24 24" fill="none"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+  <div class="mobile-menu"><a href="../pages/ai-website.html">建站服务</a><a href="../pages/seo.html">营销获客</a><a href="../pages/ai-customer-service.html">AI 增长</a><a href="../pages/b2b-factory.html">行业方案</a><a href="../pages/cases.html">案例中心</a><a href="../pages/knowledge-base.html">知识库</a><a href="../pages/blog.html">博客</a><a href="../pages/website-diagnosis.html">工具中心</a><a href="../pages/contact.html">联系我们</a></div>
+</header>
+
+  <div class="page">
+<main>
+  <section class="inner-hero" style="--hero-image: url('../assets/hero-hanto-voyage.png');">
+    <div class="inner-hero-bg" aria-hidden="true"></div>
+    <div class="container inner-hero-grid">
+      <div>
+        <div class="breadcrumbs"><a href="../index.html">首页</a><span>/</span><a href="../pages/cases.html">案例中心</a><span>/</span><span>展会获客自动化案例</span></div>
+        <div class="eyebrow reveal">Exhibition Marketing</div>
+        <h1 class="reveal">展会获客自动化案例</h1>
+        <p class="reveal">会前邀约页面、现场扫码表单、会后邮件培育和销售提醒，把展会从三天活动变成完整获客周期。</p>
+        <div class="hero-actions reveal">
+          <a class="btn btn-primary magnetic" href="../pages/contact.html">预约方案诊断 <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a>
+          <a class="btn magnetic" href="#solution">查看解决方案</a>
+        </div>
+      </div>
+      <aside class="hero-panel reveal">
+        <h4>案例概览</h4>
+        <ul>
+          <li><b>行业:</b> 机械设备</li>
+          <li><b>目标市场:</b> 全球展会</li>
+          <li><b>核心成果:</b> 展会线索转化率提升 200%</li>
+        </ul>
+        <div class="chip-list"><span class="chip">展会获客</span><span class="chip">自动化</span><span class="chip">线索培育</span></div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section" id="background">
+    <div class="container">
+      <div class="section-head reveal">
+        <div><span class="section-kicker">Client Background</span><h2>客户背景与问题</h2></div>
+        <p>展会是获客入口，但如果只停留在线索收集，就浪费了展会的全部价值。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card tilt reveal">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+  <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2Z" stroke="currentColor" stroke-width="2"/>
+  <path d="M12 6v6l4 2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+</svg></div>
+          <h3>线索收集低效</h3>
+          <p>展会现场靠名片交换和纸质表单，信息不完整、录入慢，大量潜在客户在展会后就失联了。</p>
+        </article>
+        <article class="card tilt reveal">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+  <path d="M4 5h16v14H4z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M4 9h16M9 5v14" stroke="currentColor" stroke-width="2"/>
+</svg></div>
+          <h3>会后跟进断层</h3>
+          <p>展会结束后销售忙于整理资料，跟进延迟一周以上，客户热情已退，回复率极低。</p>
+        </article>
+        <article class="card tilt reveal">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M14 2v6h6M16 13H8M16 17H8M10 9H8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+</svg></div>
+          <h3>缺乏数据复盘</h3>
+          <p>没有系统化的数据记录，无法评估每场展会的投入产出比，也无法优化下一次展会的获客策略。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-dark" id="solution">
+    <div class="container split">
+      <div class="visual-card reveal"><img src="../assets/hero-hanto-voyage.png" alt="展会获客自动化解决方案"></div>
+      <div class="reveal">
+        <span class="section-kicker">Solution</span>
+        <h2>把展会从三天活动变成完整获客周期。</h2>
+        <p style="margin-top:18px">会前邀约、现场收集、会后培育、销售跟进，形成闭环自动化流程。</p>
+        <div class="feature-list">
+<div class="feature-item"><i>01</i><span><b>会前邀约系统</b>搭建展会专属邀约页面，提前触达目标客户，预约展会期间的产品演示和商务洽谈。</span></div>
+<div class="feature-item"><i>02</i><span><b>现场扫码收集</b>设计扫码表单和互动页面，展会现场快速收集客户信息和需求，自动进入 CRM。</span></div>
+<div class="feature-item"><i>03</i><span><b>会后自动跟进</b>展会结束 24 小时内自动发送个性化邮件，根据客户兴趣推荐相关产品和案例。</span></div>
+<div class="feature-item"><i>04</i><span><b>销售提醒机制</b>高意向客户自动标记并推送销售跟进提醒，确保不错过任何转化机会。</span></div>
+<div class="feature-item"><i>05</i><span><b>数据复盘报告</b>自动生成展会数据报告，包括线索量、跟进率、转化率和 ROI，为下次展会提供决策依据。</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-soft">
+    <div class="container">
+      <div class="section-head reveal">
+        <div><span class="section-kicker">Execution &amp; Results</span><h2>执行与成果</h2></div>
+        <p>从传统参展到自动化获客，每一步都在提升展会 ROI。</p>
+      </div>
+      <div class="process reveal"><div class="step"><em>01</em><h4>诊断</h4><p>展会流程审计、线索收集分析和历史数据复盘，发现会后跟进平均延迟 8 天，线索转化率仅 12%。</p></div><div class="step"><em>02</em><h4>规划</h4><p>制定会前邀约方案、现场扫码流程和会后自动化培育计划，明确 2 个月系统上线目标。</p></div><div class="step"><em>03</em><h4>执行</h4><p>第 1 个月搭建邀约页面和扫码表单系统，第 2 个月配置会后邮件培育和销售提醒流程。</p></div><div class="step"><em>04</em><h4>增长</h4><p>上线后首场展会线索收集量提升 300%，跟进响应时间缩短 80%，线索转化率提升 200%。</p></div></div>
+    </div>
+  </section>
+
+  <section class="section section-dark">
+    <div class="container">
+      <div class="section-head reveal">
+        <div><span class="section-kicker">Key Metrics</span><h2>关键数据</h2></div>
+        <p>数据不会说谎，每一个指标背后都是系统化的方法论。</p>
+      </div>
+      <div class="hero-metrics reveal">
+        <div class="metric"><b>+300%</b><span>线索收集量提升</span></div>
+        <div class="metric"><b>-80%</b><span>跟进响应时间缩短</span></div>
+        <div class="metric"><b>+200%</b><span>线索转化率提升</span></div>
+        <div class="metric"><b>+150%</b><span>客户回访率提升</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container faq-wrap">
+      <div class="reveal">
+        <span class="section-kicker">FAQ</span>
+        <h2>展会获客自动化常见问题</h2>
+        <p style="margin-top:18px">关于展会获客自动化的常见疑问，帮助你提升展会 ROI。</p>
+      </div>
+      <div class="faq-list reveal">
+<div class="faq-item active">
+  <button class="faq-q" type="button">会前邀约真的有效吗？<svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  <div class="faq-a"><p>非常有效。通过邀约页面提前触达目标客户，预约展会期间的洽谈时间，可以让展会更有针对性。根据我们的案例，会前邀约的客户成交率比随机访客高 3 倍。</p></div>
+</div>
+<div class="faq-item">
+  <button class="faq-q" type="button">扫码表单会不会降低客户体验？<svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  <div class="faq-a"><p>不会。我们设计的扫码表单极简高效，只需 3-5 个核心字段，客户 30 秒内即可完成。相比纸质表单，扫码方式更现代、更便捷，客户接受度反而更高。</p></div>
+</div>
+<div class="faq-item">
+  <button class="faq-q" type="button">会后邮件培育会不会被当成垃圾邮件？<svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  <div class="faq-a"><p>我们使用专业邮件平台，确保合规发送。邮件内容基于客户在展会上的实际兴趣定制，不是群发推广，而是有价值的跟进内容，打开率和回复率远高于行业平均。</p></div>
+</div></div>
+    </div>
+  </section>
+
+  <section class="section section-soft">
+    <div class="container">
+      <div class="section-head reveal">
+        <div><span class="section-kicker">Related Pages</span><h2>相关栏目继续浏览</h2></div>
+        <p>围绕同一增长目标，网站、营销、AI 和内容资源应该彼此连接。</p>
+      </div>
+      <div class="card-grid">
+<a class="resource-card reveal" href="../pages/case-google-ads.html">
+  <small>案例中心</small>
+  <h4>Google Ads 落地页案例</h4>
+  <p>按场景拆分落地页矩阵，精准匹配搜索意图，降低无效点击提升转化。</p>
+</a>
+<a class="resource-card reveal" href="../pages/exhibition-marketing.html">
+  <small>营销获客</small>
+  <h4>展会营销</h4>
+  <p>会前邀约、现场互动和会后跟进的完整展会获客方案，提升展会 ROI。</p>
+</a>
+<a class="resource-card reveal" href="../pages/email-marketing.html">
+  <small>营销获客</small>
+  <h4>邮件营销</h4>
+  <p>从线索培育到客户激活，用自动化邮件流程持续推动转化。</p>
+</a></div>
+    </div>
+  </section>
+
+
+<section class="cta" style="--hero-image: url('../assets/hero-hanto-voyage.png');">
+  <div class="container cta-inner">
+    <div>
+      <span class="section-kicker">Start The Voyage</span>
+      <h2>先做一次外贸网站增长诊断。</h2>
+      <p>输入你现有网站、行业和目标市场，就可以输出栏目建议、SEO 问题、转化风险和 AI 升级方向。</p>
+    </div>
+    <a class="btn btn-primary magnetic" href="../pages/contact.html">预约免费诊断 <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a>
+  </div>
+</section>
+</main></div>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">
+  <svg viewBox="0 0 64 64" fill="none">
+    <path d="M9 11c5-2 9 1 14 0 6-1 9-3 15-1 5 2 10 0 16 1 2 7-1 11 0 17 1 6 3 10 1 16-2 5 1 9-1 14-7 1-11-2-17-1-6 1-10 3-16 1-5-2-9 1-14-1-1-7 2-11 1-17-1-6-3-10-1-16 2-5-1-9 2-13Z" fill="#2B075F"/>
+    <path d="M47 18c-11 1-22 5-29 14-5 7-3 16 4 19 9 4 22-1 25-11 2-8-5-14-13-12-8 2-13 10-10 17 2 5 9 7 14 4 5-3 6-10 2-13-4-3-11-1-13 4" stroke="#fff" stroke-width="3.3" stroke-linecap="round"/>
+    <circle cx="18" cy="18" r="1.5" fill="#fff"/>
+    <circle cx="27" cy="21" r="1.7" fill="#fff"/>
+    <circle cx="38" cy="17" r="1.3" fill="#fff"/>
+    <circle cx="48" cy="28" r="2" fill="#fff"/>
+    <circle cx="16" cy="42" r="2.4" fill="#fff"/>
+    <circle cx="33" cy="52" r="1.3" fill="#fff"/>
+  </svg>
+</span>
+<span class="brand-name"><strong>瀚图出海</strong><span>Hanto Global</span></span></a>
+        <p style="margin-top:18px">瀚图出海是 AI 外贸增长服务品牌。用网站、内容、广告、AI 和数据，帮中国企业更高效获得海外客户。</p>
+      </div>
+      <div><h6>建站</h6><a href="../pages/ai-website.html">AI 智能建站</a><a href="../pages/wordpress-website.html">WordPress 外贸建站</a><a href="../pages/shopify-website.html">Shopify 独立站建设</a><a href="../pages/custom-development.html">React / Next.js 定制开发</a></div><div><h6>营销</h6><a href="../pages/seo.html">Google SEO 优化</a><a href="../pages/google-sem.html">Google SEM 代运营</a><a href="../pages/facebook-ads.html">Facebook / Instagram 投流</a><a href="../pages/social-media.html">全渠道社媒运营</a></div><div><h6>AI</h6><a href="../pages/ai-customer-service.html">AI 智能客服</a><a href="../pages/ai-lead-generation.html">AI 获客系统</a><a href="../pages/ai-content-marketing.html">AI 内容营销</a><a href="../pages/ai-data-analytics.html">AI 数据分析</a></div><div><h6>资源</h6><a href="../pages/blog.html">博客中心</a><a href="../pages/knowledge-base.html">外贸建站知识库</a><a href="../pages/q-and-a.html">问答中心</a><a href="../pages/video-tutorials.html">视频教程中心</a></div><div><h6>联系</h6><a href="../pages/contact.html">联系我们</a><a href="../pages/pricing.html">价格方案</a><a href="../pages/process.html">服务流程</a><a href="../pages/about.html">关于瀚图出海</a></div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 瀚图出海. All rights reserved.</span>
+      <span><a href="../pages/sitemap.html" style="display:inline;padding:0">全站栏目地图</a> &middot; AI Global Growth</span>
+    </div>
+  </div>
+</footer>
+<div class="float-tools" aria-label="快捷工具">
+  <a class="wechat-float" href="https://work.weixin.qq.com/kfid/kfc79a454c585d0bfe7" target="_blank" rel="noopener" aria-label="微信客服"><svg viewBox="0 0 24 24" fill="none"><path d="M9.2 7.2C5.8 7.2 3 9.4 3 12.1c0 1.5.9 2.9 2.3 3.8l-.6 2 2.3-1.1c.7.2 1.4.3 2.2.3 3.4 0 6.2-2.2 6.2-4.9S12.6 7.2 9.2 7.2Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M13.5 10.3c3 .2 5.5 2.2 5.5 4.7 0 1.3-.7 2.5-1.9 3.4l.5 1.7-2-1c-.6.2-1.3.3-2 .3-2 0-3.8-.8-4.9-2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M7.2 11.7h.01M11.2 11.7h.01" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></a>
+  <button type="button" id="backTop" aria-label="回到顶部"><svg viewBox="0 0 24 24" fill="none"><path d="m6 15 6-6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+</div>
+  <script src="../js/site.js"></script>
+</body>
+</html>
